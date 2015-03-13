@@ -1,6 +1,6 @@
 # Introduction
 
-This page introduces how to build Craft from the checked out source.
+This page introduces how to build Craft from the cloned source.
 
 
 # Details
